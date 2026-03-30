@@ -1,0 +1,11 @@
+{
+  "plugins": null,
+  "categories": {},
+  "rules": {},
+  "env": {
+    "builtin": true,
+    "node": true
+  },
+  "globals": {},
+  "ignorePatterns": ["dist/", "node_modules/"]
+}
